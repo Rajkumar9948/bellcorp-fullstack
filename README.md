@@ -1,70 +1,210 @@
-# Getting Started with Create React App
+Event Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack Event Management Web Application built using:
 
-## Available Scripts
+Frontend: React.js
 
-In the project directory, you can run:
+Backend: Node.js + Express
 
-### `npm start`
+Database: SQLite
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Authentication: JWT
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This application allows users to explore events, register for them, and manage their registrations via a personalized dashboard.
 
-### `npm test`
+🚀 Features
+🔐 Authentication
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+User Registration
 
-### `npm run build`
+User Login
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+JWT-based authentication
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Protected routes
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Logout functionality
 
-### `npm run eject`
+🎯 Event Discovery
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+View all events
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Search events by name
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Filter by category
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Filter by location
 
-## Learn More
+Pagination support
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Responsive event grid layout
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+📝 Event Registration
 
-### Code Splitting
+Register for events
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Prevent duplicate registrations
 
-### Analyzing the Bundle Size
+Capacity validation (cannot register if full)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Input validation for Event ID
 
-### Making a Progressive Web App
+Real-time UI update after registration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+📊 User Dashboard
 
-### Advanced Configuration
+View Upcoming Events
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+View Past Events
 
-### Deployment
+Cancel event registration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Auto refresh after cancellation
 
-### `npm run build` fails to minify
+Protected dashboard route
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🎨 UI Enhancements
+
+Modern Navbar
+
+Responsive card layout
+
+Hover effects
+
+Toast notifications (react-toastify)
+
+Clean and professional styling
+
+🛠️ Tech Stack
+Frontend
+
+React.js
+
+React Router
+
+Axios
+
+React Toastify
+
+Backend
+
+Node.js
+
+Express.js
+
+SQLite
+
+JWT (JSON Web Token)
+
+Middleware authentication
+
+📂 Project Structure
+/client
+  /src
+    /components
+    /pages
+    /context
+    /api
+/server
+  /controllers
+  /routes
+  /middleware
+  /database
+
+⚙️ Installation & Setup
+1️⃣ Clone Repository
+git clone <your-repo-url>
+cd project-folder
+
+2️⃣ Backend Setup
+cd server
+npm install
+
+
+Create a .env file:
+
+PORT=5000
+JWT_SECRET=your_secret_key
+
+
+Start backend:
+
+npm run dev
+
+
+Backend runs on:
+
+http://localhost:5000
+
+3️⃣ Frontend Setup
+cd client
+npm install
+npm start
+
+
+Frontend runs on:
+
+http://localhost:3000
+
+🔑 API Endpoints
+Auth Routes
+POST   /api/auth/register
+POST   /api/auth/login
+
+Event Routes
+GET    /api/events
+
+
+Supports:
+
+search
+
+category
+
+location
+
+page
+
+limit
+
+Registration Routes
+POST    /api/registrations/register
+DELETE  /api/registrations/cancel/:eventId
+GET     /api/registrations/my-registrations
+
+🧠 Business Logic Highlights
+
+Prevent invalid Event ID
+
+Prevent duplicate registrations
+
+Validate numeric input
+
+Capacity check before insert
+
+Dashboard splits events into:
+
+Upcoming
+
+Past
+
+Backend handles date filtering
+
+Protected routes using middleware
+
+
+
+
+🏁 Project Status
+
+✅ Fully Functional
+✅ Production-ready logic
+✅ Clean UI
+✅ Assignment-ready
+✅ Portfolio-ready
+
+👨‍💻 Author
+
+Rajkumar
+Full Stack Developer
+
